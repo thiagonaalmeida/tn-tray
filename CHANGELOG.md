@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10
+
+- Updated the tray icon and Windows startup features to load `ctypes` from its new location in Thunderbird 163 while retaining support for earlier versions.
+- Tested on Windows with Thunderbird 161.0, 162.0 and 163.0b4.
+
 ## 1.0.9
 
 - Thunderbird 152 or later. The maximum version was removed. Each new Thunderbird version is reviewed during its beta; if it requires changes, a new TN Tray version is published.
